@@ -540,8 +540,7 @@ function initPayPalButton() {
       });
     },
     onApprove: function(data, actions) {
-      return actions.order.capture().then(function(orderData) {
-        console.log('Capture result', orderData, JSON.stringify(orderData, null, 2));
+      return actions.order.capture().then(function() {
         showPayDone();
       });
     },
@@ -584,7 +583,8 @@ const items=[...document.querySelectorAll('.g-item')],lb=document.getElementById
 lbImg=lb.querySelector('img'),lbCap=lb.querySelector('.cap');let cur=0;
 function show(i){cur=(i+items.length)%items.length;const it=items[cur];
 lbImg.src=it.querySelector('img').src;
-lbCap.innerHTML=it.querySelector('figcaption').innerHTML+' <a href="https://x.com/ChujoPika/status/'+it.dataset.id+'" target="_blank" rel="noopener">Переглянути оригінальний допис ↗</a>';
+const link=document.createElement('a');link.href='https://x.com/ChujoPika/status/'+encodeURIComponent(it.dataset.id);link.target='_blank';link.rel='noopener';link.textContent='Переглянути оригінальний допис ↗';
+lbCap.textContent='';lbCap.append(...[...it.querySelector('figcaption').childNodes].map(n=>n.cloneNode(true)),' ',link);
 lb.classList.add('on');}
 items.forEach((it,i)=>it.addEventListener('click',()=>show(i)));
 lb.querySelector('.close').addEventListener('click',()=>lb.classList.remove('on'));

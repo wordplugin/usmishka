@@ -1,0 +1,25 @@
+# 秘密情報・環境設定
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# OS・エディタが作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python のキャッシュ (tools/)
+__pycache__/
+*.pyc
+
+# 一時ファイル・ログ
+*.log
+*.tmp
+node_modules/
