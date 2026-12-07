@@ -398,6 +398,42 @@ Financial Reports
 - 差引 / −1,561,039円
 
 こども力士3名が両国国技館の全国大会に出場しました。不足分については2023年度の残額および運営資金を充当しています。[招致プロジェクトの詳細はこちら](https://usmishka.jp/wanpak.html)。
+2025年度 決算報告(正味財産増減計算書) 2025年9月1日〜2026年8月31日
+
+- 科目(単位:円) / 公益 / 共益 / 合計
+- 経常収益
+- 寄付金(キャラバン第5弾) / 2,219,080 / 0 / 2,219,080
+- 受取入会金(G20 YEA Japan Council) / 0 / 60,000 / 60,000
+- 受取会費(G20 YEA Japan Council) / 0 / 3,122,000 / 3,122,000
+- 受取利息 / 0 / 11,312 / 11,312
+- その他雑収入(国際ビジネス交流会参加者負担金等) / 0 / 1,172,740 / 1,172,740
+- 経常収益計 / 2,219,080 / 4,366,052 / 6,585,132
+- 経常費用
+- 支援関連事業費(キャラバン第5弾) / 1,715,093 / 0 / 1,715,093
+- 配布品 / 651,341 / 0 / 651,341
+- 燃料費 / 612,699 / 0 / 612,699
+- 旅費交通費 / 200,500 / 0 / 200,500
+- 車両費 / 185,180 / 0 / 185,180
+- 支払手数料 / 65,373 / 0 / 65,373
+- 会員関連事業費 / 0 / 3,630,226 / 3,630,226
+- 支払会費(G20 YEA国際本部等) / 0 / 2,498,647 / 2,498,647
+- 会議費(交流会・Summit報告会) / 0 / 1,094,300 / 1,094,300
+- 消耗品費 / 0 / 1,917 / 1,917
+- 支払手数料 / 0 / 35,362 / 35,362
+- 管理費 / 0 / 59,155 / 59,155
+- 通信費 / 0 / 4,221 / 4,221
+- 支払手数料 / 0 / 54,934 / 54,934
+- 経常費用計 / 1,715,093 / 3,689,381 / 5,404,474
+- 当期経常増減額 / 503,987 / 676,671 / 1,180,658
+- 過年度修正損(前期PayPal残高の為替換算差額) / 0 / 63,211 / 63,211
+- 法人税、住民税及び事業税 / 0 / 20,000 / 20,000
+- 当期正味財産増減額 / 503,987 / 593,460 / 1,097,447
+- 正味財産期首残高 / 2,022,160 / 2,990,523 / 5,012,683
+- 正味財産期末残高 / 2,526,147 / 3,583,983 / 6,110,130
+
+公益部分は支援キャラバン第5弾及び使途指定の支援金、共益部分はG20 YEA Japan Councilの運営及び法人運営に係る収支です。ご寄付はすべて公益部分(支援活動)に充てています。
+
+本計算書類は、2026年11月25日の定時社員総会で承認されました。[PDF版はこちら](https://usmishka.jp/assets/reports/r7report.pdf)。
 [2025年度決算報告 (PDF)](https://usmishka.jp/assets/reports/r7report.pdf) [2024年度決算報告 (PDF)](https://usmishka.jp/assets/reports/r6report.pdf) [2023年度決算報告 (PDF)](https://usmishka.jp/assets/reports/r5report.pdf) [2022年度決算報告 (PDF)](https://usmishka.jp/assets/reports/r4report.pdf)
 
 ### 団体概要
@@ -991,6 +1027,42 @@ Caravan #1 — final report as of Dec 31, 2022
 - Transport / 51,065
 - Expense subtotal / 1,468,091
 - Carried over / 218,909
+FY2025 financial statement Sep 1, 2025 – Aug 31, 2026
+
+- Item (JPY) / Public benefit / Mutual benefit / Total
+- Ordinary revenue
+- Donations (Caravan #5) / 2,219,080 / 0 / 2,219,080
+- Admission fees (G20 YEA Japan Council) / 0 / 60,000 / 60,000
+- Membership fees (G20 YEA Japan Council) / 0 / 3,122,000 / 3,122,000
+- Interest income / 0 / 11,312 / 11,312
+- Other income (participant contributions for international business exchange events, etc.) / 0 / 1,172,740 / 1,172,740
+- Total revenue / 2,219,080 / 4,366,052 / 6,585,132
+- Ordinary expenses
+- Aid program costs (Caravan #5) / 1,715,093 / 0 / 1,715,093
+- Distributed goods / 651,341 / 0 / 651,341
+- Fuel / 612,699 / 0 / 612,699
+- Travel / 200,500 / 0 / 200,500
+- Vehicles / 185,180 / 0 / 185,180
+- Fees / 65,373 / 0 / 65,373
+- Membership program costs / 0 / 3,630,226 / 3,630,226
+- Dues (G20 YEA international HQ, etc.) / 0 / 2,498,647 / 2,498,647
+- Meetings (exchange events, Summit debrief) / 0 / 1,094,300 / 1,094,300
+- Consumables / 0 / 1,917 / 1,917
+- Fees / 0 / 35,362 / 35,362
+- Administration / 0 / 59,155 / 59,155
+- Communications / 0 / 4,221 / 4,221
+- Fees / 0 / 54,934 / 54,934
+- Total expenses / 1,715,093 / 3,689,381 / 5,404,474
+- Ordinary surplus / 503,987 / 676,671 / 1,180,658
+- Prior-period adjustment (FX on PayPal balance) / 0 / 63,211 / 63,211
+- Corporate and local taxes / 0 / 20,000 / 20,000
+- Change in net assets / 503,987 / 593,460 / 1,097,447
+- Net assets, beginning / 2,022,160 / 2,990,523 / 5,012,683
+- Net assets, end / 2,526,147 / 3,583,983 / 6,110,130
+
+"Public benefit" covers Caravan #5 and earmarked aid donations; "mutual benefit" covers running the G20 YEA Japan Council and the association itself. All donations go to the public-benefit (aid) side.
+
+Approved at the general meeting of members on Nov 25, 2026. [PDF (Japanese)](https://usmishka.jp/assets/reports/r7report.pdf).
 [FY2025 financial statement (PDF, JP)](https://usmishka.jp/assets/reports/r7report.pdf) [FY2024 (PDF, JP)](https://usmishka.jp/assets/reports/r6report.pdf) [FY2023 (PDF, JP)](https://usmishka.jp/assets/reports/r5report.pdf) [FY2022 (PDF, JP)](https://usmishka.jp/assets/reports/r4report.pdf)
 
 ### Follow us on X
@@ -1321,6 +1393,42 @@ Evacuation
 - Транспорт / 51 065
 - Проміжний підсумок витрат / 1 468 091
 - Перенесено далі / 218 909
+Фінансовий звіт за 2025 фін. рік 1 вересня 2025 – 31 серпня 2026
+
+- Стаття (єни) / Суспільна / Взаємна / Усього
+- Звичайні доходи
+- Пожертви (Караван №5) / 2 219 080 / 0 / 2 219 080
+- Вступні внески (G20 YEA Japan Council) / 0 / 60 000 / 60 000
+- Членські внески (G20 YEA Japan Council) / 0 / 3 122 000 / 3 122 000
+- Відсотки / 0 / 11 312 / 11 312
+- Інші доходи (внески учасників міжнародних бізнес-зустрічей тощо) / 0 / 1 172 740 / 1 172 740
+- Усього доходів / 2 219 080 / 4 366 052 / 6 585 132
+- Звичайні витрати
+- Витрати на допомогу (Караван №5) / 1 715 093 / 0 / 1 715 093
+- Роздані товари / 651 341 / 0 / 651 341
+- Пальне / 612 699 / 0 / 612 699
+- Поїздки / 200 500 / 0 / 200 500
+- Транспорт / 185 180 / 0 / 185 180
+- Комісії / 65 373 / 0 / 65 373
+- Витрати членської програми / 0 / 3 630 226 / 3 630 226
+- Внески (міжнародний офіс G20 YEA тощо) / 0 / 2 498 647 / 2 498 647
+- Зустрічі (бізнес-зустрічі, звіт про саміт) / 0 / 1 094 300 / 1 094 300
+- Витратні матеріали / 0 / 1 917 / 1 917
+- Комісії / 0 / 35 362 / 35 362
+- Адміністрування / 0 / 59 155 / 59 155
+- Зв'язок / 0 / 4 221 / 4 221
+- Комісії / 0 / 54 934 / 54 934
+- Усього витрат / 1 715 093 / 3 689 381 / 5 404 474
+- Результат звичайної діяльності / 503 987 / 676 671 / 1 180 658
+- Коригування попередніх періодів (курсова різниця PayPal) / 0 / 63 211 / 63 211
+- Податки / 0 / 20 000 / 20 000
+- Зміна чистих активів / 503 987 / 593 460 / 1 097 447
+- Чисті активи на початок / 2 022 160 / 2 990 523 / 5 012 683
+- Чисті активи на кінець / 2 526 147 / 3 583 983 / 6 110 130
+
+«Суспільна» частина — Караван №5 і цільові пожертви на допомогу; «взаємна» — діяльність G20 YEA Japan Council та управління асоціацією. Усі пожертви спрямовано на суспільну частину (допомогу).
+
+Затверджено загальними зборами членів 25 листопада 2026 р. [PDF (япон.)](https://usmishka.jp/assets/reports/r7report.pdf).
 [Фінансовий звіт за 2025 фін. рік (PDF, яп.)](https://usmishka.jp/assets/reports/r7report.pdf) [2024 (PDF, яп.)](https://usmishka.jp/assets/reports/r6report.pdf) [2023 (PDF, яп.)](https://usmishka.jp/assets/reports/r5report.pdf) [2022 (PDF, яп.)](https://usmishka.jp/assets/reports/r4report.pdf)
 
 ### Стежте за нами в X
